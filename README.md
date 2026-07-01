@@ -11,7 +11,7 @@ This is my first multi-page website portfolio project for The Odin Project.
 - Managing project versions using Git and GitHub
 
 ### Featured Recipes:
-1. Custom Pizza Dough
-2. Pizza Sauce
-3. TBD (Third Recipe)
+1. NY style pizza dough
+2. NY style pizza sauce
+3. Margherita Pizza
 
